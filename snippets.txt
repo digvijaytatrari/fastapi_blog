@@ -1,0 +1,72 @@
+posts: list[dict] = [
+    {
+        "id": 1,
+        "author": "Corey Schafer",
+        "title": "FastAPI is Awesome",
+        "content": "This framework is really easy to use and super fast.",
+        "date_posted": "April 20, 2025"
+    },
+    {
+        "id": 2,
+        "author": "Angela Yu",
+        "title": "Getting Started with Python",
+        "content": "Python is one of the easiest programming languages to learn.",
+        "date_posted": "April 22, 2025"
+    },
+    {
+        "id": 3,
+        "author": "Arjan Codes",
+        "title": "Writing Clean Python Code",
+        "content": "Clean code improves readability, maintainability, and teamwork.",
+        "date_posted": "April 25, 2025"
+    },
+    {
+        "id": 4,
+        "author": "Traversy Media",
+        "title": "Introduction to Docker",
+        "content": "Docker helps package applications and their dependencies consistently.",
+        "date_posted": "May 1, 2025"
+    },
+    {
+        "id": 5,
+        "author": "Tech With Tim",
+        "title": "Understanding REST APIs",
+        "content": "REST APIs allow applications to communicate over HTTP using standard methods.",
+        "date_posted": "May 5, 2025"
+    },
+    {
+        "id": 6,
+        "author": "FreeCodeCamp",
+        "title": "Mastering SQL Basics",
+        "content": "Learn SELECT, INSERT, UPDATE, DELETE, and JOIN queries with examples.",
+        "date_posted": "May 10, 2025"
+    },
+    {
+        "id": 7,
+        "author": "Hussein Nasser",
+        "title": "Backend System Design",
+        "content": "Scalable backend systems require proper architecture and database design.",
+        "date_posted": "May 15, 2025"
+    },
+    {
+        "id": 8,
+        "author": "Sebastian Ramirez",
+        "title": "Async Programming in FastAPI",
+        "content": "Async endpoints improve performance for I/O-bound operations.",
+        "date_posted": "May 18, 2025"
+    },
+    {
+        "id": 9,
+        "author": "Real Python",
+        "title": "Virtual Environments Explained",
+        "content": "Virtual environments isolate project dependencies and avoid conflicts.",
+        "date_posted": "May 22, 2025"
+    },
+    {
+        "id": 10,
+        "author": "CodingEntrepreneurs",
+        "title": "Deploying FastAPI with Docker",
+        "content": "Containerize your FastAPI application for easy deployment and scalability.",
+        "date_posted": "May 28, 2025"
+    }
+]
